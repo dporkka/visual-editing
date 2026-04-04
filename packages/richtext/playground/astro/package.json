@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@storyblok/astro": "workspace:*",
-    "astro": "^5.5.3"
+    "astro": "^5.18.1"
   },
   "nx": {
     "projectType": "application"
